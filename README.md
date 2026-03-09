@@ -2,6 +2,10 @@
 
 Project goal: download and prepare data from InfoCuria (Court of Justice of the European Union) for later analysis.
 
+Website: [https://infocuria.curia.europa.eu/tabs/tout?lang=EN](https://infocuria.curia.europa.eu/tabs/tout?lang=EN)
+
+Advanced search (used in the script): [https://juris.curia.europa.eu/juris/recherche.jsf?language=en](https://juris.curia.europa.eu/juris/recherche.jsf?language=en) 
+
 ## Script
 
 - `01_dataset_downloader.py`: downloads InfoCuria listing pages, extracts the main case fields, and saves the results to a CSV file.
